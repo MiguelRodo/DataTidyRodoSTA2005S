@@ -47,4 +47,5 @@
 ^data_tidy_energy_consumption\.html/
 ^data_tidy_energy_consumption\.html$
 # End of projr section
-
+^AGENTS\.md$
+^\.agents$
